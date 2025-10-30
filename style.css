@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111827;
+    color: #F3F4F6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #1F2937;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #60A5FA;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #9CA3AF;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #374151;
+    color: #E5E7EB;
+    margin: 0 10px;
+    transition: background-color 0.2s;
+}
+
+.nav-btn:hover{
+    background-color: #4B5563;
+}
+
+.nav-btn.active-nav {
+    background-color: #3B82F6;
+    color: white;
+}
+
+.page {display: none;}
+.page.active {display: block;}
+
+h2 {
+    color: #60A5FA;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #374151;
+    padding-bottom: 5px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #374151;
+    text-align: left;
+}
+
+thead th{
+    background-color: #374151;
+    color: #E5E7EB;
+}
+
+tbody tr:hover {
+    background-color: #374151;
+}
+
+#no-students-msg {
+    text-align: center;
+    color: #9CA3AF;
+    padding: 20px;
+}
+
+/* form styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    color: #D1D5DB;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    background-color: #374151;
+    border: 1px solid #4B5563;
+    border-radius: 6px;
+    color: #F3F4F6;
+    font-size: 16px;
+}
+
+.form-group input:focus{
+    outline: none;
+    border-color: #3B82F6;
+    box-shadow: 0 0 0 2px #3B82F6;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.submit-btn{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #3B82F6;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #2563EB;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #F87171;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.delete-btn:hover {
+    color: #EF4444;
+    text-decoration: underline;
+}

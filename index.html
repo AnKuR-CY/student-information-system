@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Student Information System</h1>
+            <p>A simple SIS using local storage</p>
+        </header>
+
+        <nav>
+            <button id="btn-view-students" class="nav-btn active-nav">View Students</button>
+            <button id="btn-add-student" class="nav-btn">Add New Student</button>
+        </nav>
+
+        <main id="app-content">
+
+            <!-- Student List Page -->
+            <section id="page-view-students" class="page active">
+                <h2>All Students</h2>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Major</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="student-list-tbody">
+                        </tbody>
+                    </table>
+                    <p id="no-students-msg">No students found. Add one!</p>
+                </div>
+            </section>
+
+            <!-- Add Student Page -->
+            <section id="page-add-student" class="page">
+                <h2>Add New Student</h2>
+                <form id="add-student-form">
+                    <div class="form-group">
+                        <label for="studentId">Student ID</label>
+                        <input type="text" id="studentId" required placeholder="e.g., 1001">
+                    </div>
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" required placeholder="e.g., Jane Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="e.g., jane.doe@school.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="major">Major</label>
+                        <input type="text" id="major" required placeholder="e.g., Computer Science">
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">Save Student</button>
+                    </div>
+                </form>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
